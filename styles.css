@@ -377,7 +377,7 @@ body.menu-open { overflow: hidden; }
   margin-top: 22px;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(36px, 5.5vw, 78px);
+  font-size: clamp(36px, 5.5vw, 74px);
   line-height: 0.94;
   letter-spacing: -0.005em;
   text-transform: uppercase;
@@ -1661,7 +1661,7 @@ body.bar-on { --bar-h: 74px; }
   .logo-text small { font-size: 9.5px; }
   .hdr-actions .btn--sm { padding: 9px 11px; font-size: 12px; min-height: 40px; }
   .hdr-actions .btn--sm .ic { width: 15px; height: 15px; }
-  .hero h1 { font-size: clamp(34px, 10.4vw, 46px); }
+  .hero h1 { font-size: clamp(31px, 10vw, 46px); }
   .h1-hl { box-shadow: 4px 4px 0 var(--ink); }
   .hero-facts { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-top: 14px; }
   .hero-facts li {
